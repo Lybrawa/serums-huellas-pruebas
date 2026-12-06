@@ -44,5 +44,21 @@
     "resolucion": null,
     "secuencia": 3,
     "tipo": "INCIDENTE"
+  },
+  {
+    "descripcion": "Se restaur� el padr�n desde el snapshot; la alteraci�n fue manual en la base.",
+    "fecha": "2026-12-06T03:28:25Z",
+    "firma": "ThQ4vruR9tlpLbUQYXupoSOgJwuHB8YTMZw3XNhD63hOzwwZT6YM+TiXr02GZdQFYIDlpAc/oEoA+RkoqDNHCA==",
+    "hash": "3fb54fa46a552d4dc737b1dd97f1f604a0345580e4c56039959c0666aa812071",
+    "hash_anterior": "6500ac04f16a2b1d47e5c95e4b16585a36703f943bee6d8c5b4ca617a3ebf4cf",
+    "huellas": {
+      "configuracion": "aa73460b24effa904c283f7c748635e5e09096a5a2258d1518dad9bfbebbfede",
+      "oferta": "ba4e3bac880b40819c32136368b98c25b3fa01fcbe24bd8bdb6d9f2676c82f28",
+      "padron": "c550174d280931250d4bc443dafcd7282824e953a8a9341a971c05f3be27c48f"
+    },
+    "proceso": "2026-II",
+    "resolucion": "RD 200-2027-DIGEP",
+    "secuencia": 4,
+    "tipo": "INCIDENTE_RESUELTO"
   }
 ]
